@@ -121,6 +121,6 @@ Other databases might have their own way of disabling
 <code>REFERENECES</code> constraint checks.  Or you might be able to
 remove the REFERENCES constraint from a table before DELETE FROM a table
 that's the target of those REFERENCES.  I did not try these.
- 
-      that's the target of those REFERENCES.  I did not try these.</p>
+
+
 
