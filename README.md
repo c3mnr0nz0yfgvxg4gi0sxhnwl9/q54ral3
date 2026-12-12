@@ -91,14 +91,14 @@ aren't referenced by the Dep tables.
 For each group of 10 rows in a Base table, we refer to all 10 of
 those from a row in the corresponding Dep table.  Then we skip the
 11th row (so we can delete it later).  Then the next row in the Dep
-table referes to the next 10 rows in the Base table.
+table refers to the next 10 rows in the Base table.
 
 The test
 --------
 
 Once the database is setup, we delete every 11th row from each
 Base table; we note the time required to do it.  Remember that
-the Dep tables refere to 10 rows from their Base tables, then
+the Dep tables refer to 10 rows from their Base tables, then
 skip the 11th row, then repeat.  So every 11th row can be deleted
 without error.
 
